@@ -2,7 +2,7 @@ import HeroShapeSplit from "@/components/sections/hero/HeroShapeSplit";
 import AboutStatementBand from "@/components/sections/about/AboutStatementBand";
 import ServicesGhostList from "@/components/sections/features/ServicesGhostList";
 import PricingScopeColumns from "@/components/sections/pricing/PricingScopeColumns";
-import TeamCoverflowCards from "@/components/sections/team/TeamCoverflowCards";
+import LiquidGlassCarouselSection from "@/components/sections/showcase/LiquidGlassCarouselSection";
 import TestimonialPortraitQuote from "@/components/sections/testimonial/TestimonialPortraitQuote";
 import ContactUnderlineForm from "@/components/sections/contact/ContactUnderlineForm";
 import ModelStage from "@/components/kit/ModelStage";
@@ -213,49 +213,11 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="team" data-webild-section="TeamCoverflowCards" data-webild-section-id="TeamCoverflowCards-1" data-section="team" className="relative z-[45]">
-        <TeamCoverflowCards
-          tag="05 / LEADERSHIP"
-          title="Behind the systems"
-          subline="Six specialists. One standard."
-          items={[
-            {
-              name: "Jessica Turner",
-              role: "Creative Director",
-              imageSrc: "https://img.b2bpic.net/free-photo/medium-shot-woman-developing-photos-darkroom_23-2149893802.jpg",
-              imageAlt: "Medium shot woman developing photos in a darkroom"
-            },
-            {
-              name: "Jordan Graham",
-              role: "Lead Architect",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-senior-woman-professional-blazer-outdoors_23-2150296629.jpg",
-              imageAlt: "Portrait of senior woman in professional blazer outdoors"
-            },
-            {
-              name: "Katie Price",
-              role: "Experience Engineer",
-              imageSrc: "https://img.b2bpic.net/free-photo/studio-portrait-attractive-happy-blonde-room-with-loft-interior_613910-89.jpg",
-              imageAlt: "Studio portrait of an attractive happy blonde in a room with a loft interior."
-            },
-            {
-              name: "Andre Reid",
-              role: "Design Systems Lead",
-              imageSrc: "https://img.b2bpic.net/free-photo/maniac-fan-home-watching-tv-celebrating-club-getting-victory_482257-119638.jpg",
-              imageAlt: "Maniac fan at home watching TV celebrating club getting victory"
-            },
-            {
-              name: "Hannah Walsh",
-              role: "Product Strategist",
-              imageSrc: "https://img.b2bpic.net/free-photo/businesswoman-working-laptop-sitting-office-suit-waiting-client-preparing-documentation_1258-194491.jpg",
-              imageAlt: "Businesswoman working on laptop sitting in office in suit waiting for client preparing documentation"
-            },
-            {
-              name: "Owen Kelly",
-              role: "Senior Developer",
-              imageSrc: "https://img.b2bpic.net/free-photo/beautiful-shot-successful-businessman-sitting-leather-couch-thinking_181624-45039.jpg",
-              imageAlt: "Beautiful shot of a successful businessman  sitting on a leather couch and thinking"
-            }
-          ]}
+      <div id="showcase" data-webild-section="LiquidGlassCarouselSection" data-webild-section-id="LiquidGlassCarouselSection-1" data-section="showcase" className="relative z-[45]">
+        <LiquidGlassCarouselSection
+          tag="05 / Showcase"
+          title="Work in motion"
+          description="Photos bend and split into colour as projects slide through our custom liquid glass lens."
         />
       </div>
 
