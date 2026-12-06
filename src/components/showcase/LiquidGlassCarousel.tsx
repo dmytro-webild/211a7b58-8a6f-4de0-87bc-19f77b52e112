@@ -22,11 +22,11 @@ export interface LiquidGlassCarouselProps {
 }
 
 const defaultItems: LiquidGlassItem[] = [
-  { image: "photo://modern dark web application dashboard interface", title: "Apex Fintech", subtitle: "Financial Analytics & Design System", alt: "Apex Fintech platform interface" },
-  { image: "photo://sleek digital brand platform website design", title: "Vortex OS", subtitle: "Cloud Infrastructure & Dashboard", alt: "Vortex OS cloud dashboard" },
-  { image: "photo://minimalist ecommerce interface web design", title: "Kura Studio", subtitle: "E-Commerce Experience & Motion", alt: "Kura Studio e-commerce site" },
-  { image: "photo://futuristic technology web application UI", title: "Synthetix AI", subtitle: "Machine Learning Workspace", alt: "Synthetix AI workspace" },
-  { image: "photo://contemporary dark architectural web design interface", title: "Nexus Systems", subtitle: "Enterprise Security & Conversion Ops", alt: "Nexus Systems platform" },
+  { image: "https://img.b2bpic.net/free-photo/representation-user-experience-interface-design_23-2150169854.jpg", title: "Apex Fintech", subtitle: "Financial Analytics & Design System", alt: "Representation of user experience and interface design" },
+  { image: "https://img.b2bpic.net/free-vector/landing-page-abstract-design-with-sphere-element-template-website-app_1217-4983.jpg", title: "Vortex OS", subtitle: "Cloud Infrastructure & Dashboard", alt: "Landing page abstract design with sphere element Template for website or app" },
+  { image: "https://img.b2bpic.net/free-photo/female-customer-reviewing-clothes_482257-84194.jpg", title: "Kura Studio", subtitle: "E-Commerce Experience & Motion", alt: "Female customer reviewing clothes" },
+  { image: "https://img.b2bpic.net/free-photo/digital-banking-transparent-screen_53876-105382.jpg", title: "Synthetix AI", subtitle: "Machine Learning Workspace", alt: "Digital banking on a transparent screen" },
+  { image: "https://img.b2bpic.net/free-photo/monochromatic-urban-minimal-landscape_23-2151012393.jpg", title: "Nexus Systems", subtitle: "Enterprise Security & Conversion Ops", alt: "Monochromatic urban minimal landscape" },
 ];
 
 const vertexShader = `
