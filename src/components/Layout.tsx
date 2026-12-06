@@ -22,8 +22,8 @@ export default function Layout() {
               href: "#pricing"
             },
             {
-              name: "Team",
-              href: "#team"
+              name: "Work",
+              href: "#showcase"
             },
             {
               name: "Contact",
