@@ -1,8 +1,12 @@
+import { useState } from "react";
 import { Outlet } from "react-router-dom";
 import NavbarMenuPill from "@/components/navbars/NavbarMenuPill";
 import FooterWordmarkLanding from "@/components/sections/footer/FooterWordmarkLanding";
+import { ContactModal } from "@/components/ContactModal";
 
 export default function Layout() {
+  const [contactOpen, setContactOpen] = useState(false);
+
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="default" data-card="filled" data-pattern="none">
       <header data-webild-section="Header">
@@ -11,25 +15,26 @@ export default function Layout() {
           navItems={[
             {
               name: "About",
-              href: "#about"
+              href: "/#about"
             },
             {
               name: "Services",
-              href: "#services"
+              href: "/#services"
             },
             {
               name: "Pricing",
-              href: "#pricing"
+              href: "/#pricing"
             },
             {
               name: "Work",
-              href: "#showcase"
+              href: "/#showcase"
             },
             {
               name: "Contact",
               href: "#contact"
             }
           ]}
+          onContactClick={() => setContactOpen(true)}
           contact={{
             text: "hello@auxent.co.uk",
             href: "mailto:hello@auxent.co.uk"
@@ -45,11 +50,11 @@ export default function Layout() {
           links={[
             {
               text: "Services",
-              href: "#services"
+              href: "/#services"
             },
             {
               text: "Pricing",
-              href: "#pricing"
+              href: "/#pricing"
             },
             {
               text: "Privacy Policy",
@@ -64,6 +69,7 @@ export default function Layout() {
           copyright="© 2026 Auxent Design. All rights reserved."
         />
       </footer>
+      <ContactModal isOpen={contactOpen} onClose={() => setContactOpen(false)} />
     </div>
   );
 }

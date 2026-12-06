@@ -10,15 +10,15 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #fefefe;
-  --primary-cta-text: #000000;
-  --secondary-cta: #141414;
-  --secondary-cta-text: #fefefe;
-  --background-accent: #14b8a6;
+  --primary-cta: #78a3a2;
+  --primary-cta-text: #ffffff;
+  --secondary-cta: #e8dfd0;
+  --secondary-cta-text: #4a341b;
+  --background-accent: #78a3a2;
 
-  --background: #000000;
-  --foreground: #fefefe;
-  --card: #141414;
+  --background: #faf6f0;
+  --foreground: #4a341b;
+  --card: #f2ebd9;
   --card-foreground: var(--foreground);
   --popover: var(--card);
   --popover-foreground: var(--foreground);
@@ -26,24 +26,24 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #141414;
-  --muted-foreground: #9a9a9a;
+  --muted: #e8dfd0;
+  --muted-foreground: #7c6246;
   --accent: var(--background-accent);
-  --accent-foreground: #000000;
-  --deep: #000000;
-  --deep-foreground: #fefefe;
-  --destructive: #e5484d;
-  --destructive-foreground: #161616;
-  --border: #1e1e1e;
-  --input: #333333;
+  --accent-foreground: #ffffff;
+  --deep: #f2ebd9;
+  --deep-foreground: #4a341b;
+  --destructive: #d66868;
+  --destructive-foreground: #ffffff;
+  --border: #e0d5c1;
+  --input: #d8cbaa;
   --ring: var(--primary-cta);
-  --tint-1: #0a5c53;
-  --tint-2: #07403a;
-  --tint-3: #042521;
+  --tint-1: #8faeb0;
+  --tint-2: #a5c3c5;
+  --tint-3: #bcd8da;
   --glow: var(--accent);
   --glass: var(--background);
   --accent-glass: color-mix(in srgb, var(--accent) 70%, transparent);
-  --model-tone: dark;
+  --model-tone: light;
 
   --font-heading: "Space Grotesk", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Plus Jakarta Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -268,6 +268,18 @@
     background-repeat: no-repeat;
     padding-bottom: 0.3rem;
     transition: background-size var(--dur-base) var(--ease-out);
+  }
+
+  .btn-contact {
+    background-color: var(--destructive);
+    color: #ffffff;
+    transition: background-color var(--dur-fast) ease, opacity var(--dur-fast) ease;
+  }
+
+  .btn-contact:hover,
+  .btn-contact:focus-visible {
+    background-color: #c45656;
+    color: #ffffff;
   }
 
   .btn-link:hover {

@@ -137,7 +137,10 @@ const PricingScopeColumns = ({
                 )}
                 {item.button && (
                   <div className="mt-auto pt-[clamp(2rem,3vw,2.5rem)]">
-                    <a href={item.button.href} className="btn-secondary w-full justify-between !px-[1.25rem] !py-[1rem]">
+                    <a
+                      href={item.button.href}
+                      className="btn-primary w-full justify-between !px-[1.25rem] !py-[1rem]"
+                    >
                       <p className="btn-label">{item.button.text}</p>
                       <svg aria-hidden="true" viewBox="0 0 12 12" className="size-[0.75rem]" fill="none" stroke="currentColor" strokeWidth="1.3">
                         <path d="M2.5 9.5l7-7M4 2.5h5.5V8" />
