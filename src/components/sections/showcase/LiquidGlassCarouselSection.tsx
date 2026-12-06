@@ -15,34 +15,34 @@ export type LiquidGlassCarouselSectionProps = {
 
 const DEFAULT_ITEMS: LiquidGlassItem[] = [
   {
-    image: "photo://modern dark web application dashboard interface",
+    image: "https://img.b2bpic.net/free-photo/close-up-admin-office-sing-tablet-design-machine-learning-algorithms_482257-112941.jpg",
     title: "Apex Fintech",
     subtitle: "Financial Analytics & Design System",
-    alt: "Apex Fintech platform interface"
+    alt: "Close up of admin in office sing tablet to design machine learning algorithms"
   },
   {
-    image: "photo://sleek digital brand platform website design",
+    image: "https://img.b2bpic.net/free-psd/business-strategy-landing-page-template_23-2150689897.jpg",
     title: "Vortex OS",
     subtitle: "Cloud Infrastructure & Dashboard",
-    alt: "Vortex OS cloud dashboard"
+    alt: "Business strategy landing page template"
   },
   {
-    image: "photo://minimalist ecommerce interface web design",
+    image: "https://img.b2bpic.net/free-photo/close-up-hand-holding-card_23-2149241415.jpg",
     title: "Kura Studio",
     subtitle: "E-Commerce Experience & Motion",
-    alt: "Kura Studio e-commerce site"
+    alt: "Close up hand holding card"
   },
   {
-    image: "photo://futuristic technology web application UI",
+    image: "https://img.b2bpic.net/free-photo/technology-concept-with-futuristic-element_23-2151910928.jpg",
     title: "Synthetix AI",
     subtitle: "Machine Learning Workspace",
-    alt: "Synthetix AI workspace"
+    alt: "Technology concept with futuristic element"
   },
   {
-    image: "photo://contemporary dark architectural web design interface",
+    image: "https://img.b2bpic.net/free-photo/high-angle-measuring-tools-still-life_23-2150440940.jpg",
     title: "Nexus Systems",
     subtitle: "Enterprise Security & Conversion Ops",
-    alt: "Nexus Systems platform"
+    alt: "High angle measuring tools still life"
   }
 ];
 
