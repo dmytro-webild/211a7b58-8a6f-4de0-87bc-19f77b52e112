@@ -126,9 +126,9 @@ export default function HomePage() {
           description="Select the package aligned with your scope, product goals, and scaling pace."
           items={[
             {
-              title: "Essentials",
+              title: "Basic",
               description: "For startups needing a focused, high-converting web launch.",
-              price: "£2,500",
+              price: "£500",
               period: "GBP / Project",
               specs: [
                 {
@@ -154,9 +154,9 @@ export default function HomePage() {
               }
             },
             {
-              title: "Professional",
+              title: "Silver Tier",
               description: "Complete website redesign and scaling system for active brands.",
-              price: "£7,500",
+              price: "£1,000",
               period: "GBP / Project",
               specs: [
                 {
@@ -182,9 +182,9 @@ export default function HomePage() {
               }
             },
             {
-              title: "Enterprise",
+              title: "DIAMOND TIER",
               description: "Comprehensive design partnership and custom infrastructure.",
-              price: "£15,000",
+              price: "£2,500",
               period: "GBP / Custom",
               specs: [
                 {
