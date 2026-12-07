@@ -26,6 +26,10 @@ export default function Layout() {
               href: "/#pricing"
             },
             {
+              name: "Payment",
+              href: "/payment"
+            },
+            {
               name: "Work",
               href: "/#showcase"
             },
@@ -55,6 +59,10 @@ export default function Layout() {
             {
               text: "Pricing",
               href: "/#pricing"
+            },
+            {
+              text: "Payment",
+              href: "/payment"
             },
             {
               text: "Privacy Policy",

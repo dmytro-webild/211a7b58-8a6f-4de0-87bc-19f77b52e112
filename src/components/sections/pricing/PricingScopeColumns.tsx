@@ -3,6 +3,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
+import ButtonStagger from "@/components/buttons/ButtonStagger";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -137,15 +138,18 @@ const PricingScopeColumns = ({
                 )}
                 {item.button && (
                   <div className="mt-auto pt-[clamp(2rem,3vw,2.5rem)]">
-                    <a
+                    <ButtonStagger
+                      text={item.button.text}
                       href={item.button.href}
+                      target={item.button.href.startsWith("http") ? "_blank" : undefined}
+                      rel={item.button.href.startsWith("http") ? "noopener noreferrer" : undefined}
                       className="btn-primary w-full justify-between !px-[1.25rem] !py-[1rem]"
-                    >
-                      <p className="btn-label">{item.button.text}</p>
-                      <svg aria-hidden="true" viewBox="0 0 12 12" className="size-[0.75rem]" fill="none" stroke="currentColor" strokeWidth="1.3">
-                        <path d="M2.5 9.5l7-7M4 2.5h5.5V8" />
-                      </svg>
-                    </a>
+                      icon={
+                        <svg aria-hidden="true" viewBox="0 0 12 12" className="size-[0.75rem]" fill="none" stroke="currentColor" strokeWidth="1.3">
+                          <path d="M2.5 9.5l7-7M4 2.5h5.5V8" />
+                        </svg>
+                      }
+                    />
                   </div>
                 )}
               </motion.div>
