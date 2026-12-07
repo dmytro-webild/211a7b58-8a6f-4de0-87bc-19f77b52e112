@@ -123,7 +123,7 @@ export default function HomePage() {
         <PricingScopeColumns
           tag="Pricing Tiers"
           title="Engagement models"
-          description="Select the package aligned with your scope, product goals, and scaling pace."
+          description="Select the package aligned with your scope, product goals, and scaling pace. UPON PAYMENT CONTACT XANDER ON WHATSAPP +447745883933."
           items={[
             {
               title: "Basic",
@@ -149,8 +149,8 @@ export default function HomePage() {
                 }
               ],
               button: {
-                text: "Start project",
-                href: "#contact"
+                text: "Pay £500 via Stripe",
+                href: "https://buy.stripe.com/cNi14mfVK2rOfFv6TU8bS04"
               }
             },
             {
@@ -177,8 +177,8 @@ export default function HomePage() {
                 }
               ],
               button: {
-                text: "Start project",
-                href: "#contact"
+                text: "Pay £1,000 via Stripe",
+                href: "https://buy.stripe.com/bJe4gycJy4zW50R2DE8bS05"
               }
             },
             {
@@ -205,8 +205,8 @@ export default function HomePage() {
                 }
               ],
               button: {
-                text: "Start project",
-                href: "#contact"
+                text: "Pay £2,500 via Stripe",
+                href: "https://buy.stripe.com/8x27sKbFu1nKalbemm8bS03"
               }
             }
           ]}

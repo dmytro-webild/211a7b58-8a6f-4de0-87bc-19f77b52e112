@@ -4,6 +4,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import { useSiteForm } from "@/components/kit/submitForm";
+import ButtonStagger from "@/components/buttons/ButtonStagger";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -141,9 +142,12 @@ const ContactUnderlineForm = ({
                 transition={{ duration: slow * 0.5, ease }}
                 className="pt-[0.5rem]"
               >
-                <button type="submit" disabled={form.sent || form.sending} aria-live="polite" className="btn-primary w-full lg:w-auto lg:min-w-[15rem]">
-                  <p className="btn-label">{form.sent ? successText : form.sending ? sendingText : form.failed ? errorText : button.text}</p>
-                </button>
+                <ButtonStagger
+                  type="submit"
+                  disabled={form.sent || form.sending}
+                  text={form.sent ? successText : form.sending ? sendingText : form.failed ? errorText : button.text}
+                  className="btn-primary w-full lg:w-auto lg:min-w-[15rem] !py-3"
+                />
               </motion.div>
             )}
           </motion.form>

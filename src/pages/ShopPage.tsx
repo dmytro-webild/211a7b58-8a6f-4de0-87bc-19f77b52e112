@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from "motion/react";
-import { ShieldCheck, Zap, Check } from "lucide-react";
+import { ShieldCheck, Zap, Check, MessageSquare } from "lucide-react";
 import Reveal from "@/components/kit/Reveal";
+import ButtonStagger from "@/components/buttons/ButtonStagger";
 
 type Product = {
   id: string;
@@ -24,7 +25,7 @@ export default function ShopPage() {
       price: "£500",
       period: "GBP / One-time",
       badge: "Popular Launch",
-      stripeUrl: "https://buy.stripe.com/test_5kA5k76W5a1",
+      stripeUrl: "https://buy.stripe.com/cNi14mfVK2rOfFv6TU8bS04",
       features: [
         "Landing page & brand setup",
         "2 to 3 weeks delivery",
@@ -41,7 +42,7 @@ export default function ShopPage() {
       price: "£1,000",
       period: "GBP / One-time",
       badge: "Best Value",
-      stripeUrl: "https://buy.stripe.com/test_8wM4g3709b5",
+      stripeUrl: "https://buy.stripe.com/bJe4gycJy4zW50R2DE8bS05",
       features: [
         "Full multi-page website & CMS",
         "4 to 6 weeks delivery",
@@ -58,7 +59,7 @@ export default function ShopPage() {
       price: "£2,500",
       period: "GBP / Custom",
       badge: "Enterprise",
-      stripeUrl: "https://buy.stripe.com/test_14k3c784dc9",
+      stripeUrl: "https://buy.stripe.com/8x27sKbFu1nKalbemm8bS03",
       features: [
         "Custom web infrastructure",
         "Tailored timeline & sprint focus",
@@ -134,9 +135,15 @@ export default function ShopPage() {
             </Reveal>
 
             <Reveal variant="up" delay={0.2}>
-              <p className="max-w-[34rem] text-balance text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">
-                Instant checkout secured by Stripe. Choose a tier or digital product to scale your web presence with Auxent.
-              </p>
+              <div className="flex flex-col gap-2">
+                <p className="max-w-[34rem] text-balance text-[length:var(--text-body)] leading-[1.5] text-muted-foreground">
+                  THANK YOU FOR CHOOSING AUXENT. Instant checkout secured by Stripe.
+                </p>
+                <div className="flex items-center gap-2 font-mono text-xs uppercase tracking-wider text-accent font-semibold">
+                  <MessageSquare className="size-4 shrink-0" />
+                  <span>UPON PAYMENT CONTACT XANDER ON WHATSAPP: +447745883933</span>
+                </div>
+              </div>
             </Reveal>
           </div>
         </div>
@@ -196,17 +203,18 @@ export default function ShopPage() {
                 </ul>
 
                 <div className="mt-auto pt-[clamp(1.75rem,2.5vw,2.5rem)]">
-                  <a
+                  <ButtonStagger
+                    text={`Buy Now — ${product.price}`}
                     href={product.stripeUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="btn-primary w-full justify-between !px-[1.25rem] !py-[1rem]"
-                  >
-                    <p className="btn-label">Buy Now — {product.price}</p>
-                    <svg aria-hidden="true" viewBox="0 0 12 12" className="size-[0.75rem]" fill="none" stroke="currentColor" strokeWidth="1.3">
-                      <path d="M2.5 9.5l7-7M4 2.5h5.5V8" />
-                    </svg>
-                  </a>
+                    icon={
+                      <svg aria-hidden="true" viewBox="0 0 12 12" className="size-[0.75rem]" fill="none" stroke="currentColor" strokeWidth="1.3">
+                        <path d="M2.5 9.5l7-7M4 2.5h5.5V8" />
+                      </svg>
+                    }
+                  />
                 </div>
               </motion.div>
             </motion.li>
